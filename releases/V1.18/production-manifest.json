@@ -1,0 +1,32 @@
+{
+  "schema_version": "arvanta_security_hardening_release_v1",
+  "product": "security-hardening-platform",
+  "version": "V1.18",
+  "commit": "44c2f82c5f2d54aff011f4baa610995bea011549",
+  "built_at": "2026-06-13T22:01:32.638Z",
+  "license_issuer_key_id": "LU1Rv9-SG-4",
+  "license_issuer_key_sha256": "2d4d51bfdf921bee79b6df0de25e80b8eaddc9a5087280694734043c4ff9a818",
+  "release_public_key_sha256": "723f0771899c0bd7e73f1f024f1df44f64390bee03dde8d84f08584acf3ad20f",
+  "artifacts": [
+    {
+      "path": "center/security-center-go-linux-amd64",
+      "sha256": "7471ba066a309ccfa821b3aff395ec471299ea3f62617ca75e2c77458366138d",
+      "bytes": 7770274
+    },
+    {
+      "path": "agent/security-agent-linux-amd64",
+      "sha256": "7a125cf48a36231c996c87d008a4bbd8940d66b1c4681ad9e9b0bc1df757461c",
+      "bytes": 7176354
+    },
+    {
+      "path": "agent/security-agent-linux-arm64",
+      "sha256": "ea8d04928842028968091359c0ee79fd2fa7f2663cb8f78c57cc9c1353f9f636",
+      "bytes": 6619298
+    },
+    {
+      "path": "agent/security-agent-windows-amd64.exe",
+      "sha256": "1fddb4f800a6f09bd5286ddf5ff0dcaa00b59af88bd553fe109025979f352126",
+      "bytes": 7270576
+    }
+  ]
+}

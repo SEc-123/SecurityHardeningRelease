@@ -1,0 +1,4 @@
+7471ba066a309ccfa821b3aff395ec471299ea3f62617ca75e2c77458366138d  center/security-center-go-linux-amd64
+7a125cf48a36231c996c87d008a4bbd8940d66b1c4681ad9e9b0bc1df757461c  agent/security-agent-linux-amd64
+ea8d04928842028968091359c0ee79fd2fa7f2663cb8f78c57cc9c1353f9f636  agent/security-agent-linux-arm64
+1fddb4f800a6f09bd5286ddf5ff0dcaa00b59af88bd553fe109025979f352126  agent/security-agent-windows-amd64.exe
