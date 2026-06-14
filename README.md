@@ -2,7 +2,7 @@
 
 Public release artifacts for Arvanta Security Hardening Platform.
 
-Current release: `V1.18`
+Current release: `V1.19`
 
 ## Linux Server Download
 
@@ -10,7 +10,7 @@ Download the management center bundle:
 
 ```bash
 BASE=https://raw.githubusercontent.com/SEc-123/SecurityHardeningRelease/main
-VER=V1.18
+VER=V1.19
 
 curl -fL -O "$BASE/releases/$VER/center/security-hardening-platform-center-linux-amd64.tar.gz"
 curl -fL -O "$BASE/releases/$VER/center/security-hardening-platform-center-linux-amd64.tar.gz.sig"
@@ -22,7 +22,7 @@ Download the Linux agents:
 
 ```bash
 BASE=https://raw.githubusercontent.com/SEc-123/SecurityHardeningRelease/main
-VER=V1.18
+VER=V1.19
 
 curl -fL -O "$BASE/releases/$VER/agent/security-agent-linux-amd64"
 curl -fL -O "$BASE/releases/$VER/agent/security-agent-linux-amd64.sig"
@@ -37,7 +37,7 @@ curl -fL -O "$BASE/releases/$VER/agent/security-agent-linux-arm64.sigstore.json"
 
 ```bash
 BASE=https://raw.githubusercontent.com/SEc-123/SecurityHardeningRelease/main
-VER=V1.18
+VER=V1.19
 
 mkdir -p security-hardening-platform-$VER
 cd security-hardening-platform-$VER
@@ -86,13 +86,13 @@ cosign verify-blob \
 
 ## Artifact Layout
 
-- `releases/V1.18/center/security-hardening-platform-center-linux-amd64.tar.gz`
-- `releases/V1.18/center/security-center-go-linux-amd64`
-- `releases/V1.18/agent/security-agent-linux-amd64`
-- `releases/V1.18/agent/security-agent-linux-arm64`
-- `releases/V1.18/agent/security-agent-windows-amd64.exe`
-- `releases/V1.18/checksums.txt`
-- `releases/V1.18/production-manifest.json`
+- `releases/V1.19/center/security-hardening-platform-center-linux-amd64.tar.gz`
+- `releases/V1.19/center/security-center-go-linux-amd64`
+- `releases/V1.19/agent/security-agent-linux-amd64`
+- `releases/V1.19/agent/security-agent-linux-arm64`
+- `releases/V1.19/agent/security-agent-windows-amd64.exe`
+- `releases/V1.19/checksums.txt`
+- `releases/V1.19/production-manifest.json`
 - `arvanta-cyber-inc-security-hardening-cosign.pub`
 
 Every public artifact has a detached `.sig` and `.sigstore.json` bundle.
